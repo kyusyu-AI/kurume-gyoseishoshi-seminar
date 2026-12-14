@@ -10,6 +10,7 @@
 | 📘 | **AI活用テキスト**　研修の内容を、読み返せる形にまとめたもの | [テキストを読む](AI活用テキスト.md) |
 | 🧰 | **処遇改善チェック スキル**　賃金台帳とキャリアパス表を渡して「チェックして」と言うだけ | [ZIPをダウンロード](https://github.com/kyusyu-AI/kurume-gyoseishoshi-seminar/raw/main/skills/shogu-kaizen-check.zip) |
 | 🎁 | **資料づくりの道具箱**　「説明会のスライドを10枚で」と頼むだけで、見せられる資料に | [ZIPをダウンロード](https://github.com/kyusyu-AI/kurume-gyoseishoshi-seminar/raw/main/skills/shiryo-dougubako.zip) |
+| 📚 | **おすすめのリポジトリ**　公式のスキル集から、先生方に役立つものを厳選 | [一覧を見る](おすすめリポジトリ.md) |
 | 🧪 | **試すための架空のデータ**　スキルを安心して試せる、番号だけの表 | [データを見る](samples/) |
 
 ## はじめての方は

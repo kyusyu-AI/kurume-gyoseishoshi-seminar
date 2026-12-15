@@ -28,7 +28,7 @@
 
 <sub>出典（2026年12月13日に確認）</sub>
 
-- <sub>e-Gov法令検索 https://laws.e-gov.go.jp/ ／ 海外の裁判の例：本編の参考文献（p.66）</sub>
+- <sub>e-Gov法令検索 https://laws.e-gov.go.jp/ ／ 海外の裁判の例：本編の参考文献（p.65）</sub>
 
 ---
 

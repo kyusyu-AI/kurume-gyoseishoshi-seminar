@@ -74,6 +74,9 @@
 3. ステップ1の ZIP を選ぶ
 4. 「Your plugins」に出てきたら完了。ZIP の数だけくり返します
 
+![スキルを入れる場所](docs/img/settei-skill.png)
+（公式ヘルプの手順をもとに描いた図です。実際の画面とは、細部が違うことがあります）
+
 > 左のメニューに「Plugins」がなく「Customize」がある場合：
 > 「Customize」→「Skills」→「＋」→「Create skill」→「Upload a skill」
 

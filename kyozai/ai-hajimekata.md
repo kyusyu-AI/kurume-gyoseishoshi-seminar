@@ -27,8 +27,11 @@
 
 ## 3. 最初にやっておく設定（1分）
 
-左下の自分の名前 →「Settings（設定）」→「Privacy（プライバシー）」→
-**「Help Improve our AI models」をオフ**
+左下の自分の名前 →「設定（Settings）」→「プライバシー（Privacy）」→
+**「AIモデルの改善を支援する」（Help Improve our AI models）をオフ**
+
+![学習の設定をオフにする場所](../docs/img/settei-gakushu.png)
+（公式ヘルプの手順をもとに描いた図です。実際の画面とは、細部が違うことがあります）
 
 会話の内容を AI の学習に使わせない設定です。
 

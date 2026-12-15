@@ -1,9 +1,9 @@
-# 先生の業務で AI を使うときの tips 20
+# 先生の業務で AI を使うときの tips 26
 
 12月16日のくるめ支部研修会「行政書士のAI活用 はじめの一歩」の補足資料です。
 1つの tip が1ページです。気になる場面だけ開いてください。
 
-印刷する方は [印刷用（A4・目次＋20枚）](tips-insatsu.pdf) をどうぞ。
+印刷する方は [印刷用（A4・目次＋26枚）](tips-insatsu.pdf) をどうぞ。
 
 ## お客さんの情報を守る
 
@@ -18,6 +18,8 @@
 | 7 | [うっかり、名前の入った書類を入れてしまったとき](tips/07-ukkari.md) | 本編p.36の続き |
 | 8 | [事務所のAIルールを決めるとき](tips/08-jimusho-rule.md) | 本編p.36の続き |
 | 9 | [お客さんに、AIを使うと伝えるとき](tips/09-okyakusan-ni-tsutaeru.md) | 本編p.29の続き |
+| 22 | [事務所のネットを、見直すとき](tips/22-net-wo-minaosu.md) |  |
+| 23 | [AIのアカウントを、作るとき](tips/23-account-wo-tsukuru.md) | tips 4の続き |
 
 ## AIの答えを確かめる
 
@@ -27,6 +29,8 @@
 | 11 | [同じ質問なのに、前と答えが違ったとき](tips/11-kotae-ga-kawaru.md) | 本編p.33の続き |
 | 12 | [手数料・様式・期限をAIに聞くとき](tips/12-nendo-de-kawaru.md) |  |
 | 13 | [GitHubで見つけたスキルを入れるとき](tips/13-skill-wo-ireru.md) | 本編p.41〜42の続き |
+| 24 | [AIに、件数や日付を聞くとき](tips/24-kensu-wo-kiku.md) | tips 10の続き |
+| 25 | [契約書や規約を、AIに見せるとき](tips/25-keiyakusho.md) |  |
 
 ## AIに任せる
 
@@ -39,6 +43,8 @@
 | 18 | [お客さんに、必要な書類を伝えるとき](tips/18-hitsuyou-shorui.md) |  |
 | 19 | [役所から、補正の電話を受けたとき](tips/19-hosei-memo.md) |  |
 | 20 | [報酬の入金を、お願いするとき](tips/20-nyuukin.md) |  |
+| 21 | [メールを、AIにつないだとき](tips/21-mail-wo-tsunagu.md) | 本編p.29の続き |
+| 26 | [補助者にも、AIを使ってもらうとき](tips/26-hojosha.md) | tips 8の続き |
 
 ---
 

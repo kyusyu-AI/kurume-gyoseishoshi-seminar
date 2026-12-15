@@ -1,4 +1,4 @@
-[← 目次](../tips.md) ｜ [前へ：19](19-hosei-memo.md)
+[← 目次](../tips.md) ｜ [前へ：19](19-hosei-memo.md) ｜ [次へ：21](21-mail-wo-tsunagu.md)
 
 <sub>AIに任せる</sub>
 
@@ -25,4 +25,4 @@
 
 ---
 
-[← 目次](../tips.md) ｜ [前へ：19](19-hosei-memo.md)
+[← 目次](../tips.md) ｜ [前へ：19](19-hosei-memo.md) ｜ [次へ：21](21-mail-wo-tsunagu.md)
